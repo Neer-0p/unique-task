@@ -1,5 +1,8 @@
 .hero {
     background-image: url(/images/Rectangle\ 1.png);
+    background-size: cover;   
+    background-repeat: no-repeat;
+    background-position: center;
     height: 600px;
     display: flex;
     align-items: center;
@@ -23,7 +26,7 @@
 
 .nav-link {
     font-weight: 500;
-    color: #fff !important;
+    color: #fff
 }
 
 .title {
