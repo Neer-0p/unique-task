@@ -1,17 +1,23 @@
 @media (max-width: 991px) {
-            .center-logo {
-                position: static;
-                transform: none;
-                margin: 10px auto;
-            }
+    .center-logo {
+        position: static;
+        transform: none;
+        margin: 10px auto;
+    }
 
-            .navbar-transparent {
-                background: rgba(0, 0, 0, 0.4);
-                backdrop-filter: blur(4px);
-            }
+    .navbar-transparent {
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(4px);
+    }
 
-            .title {
-                width: 100%;
-                border-width: 2px;
-            }
-        }
+    .title {
+        width: 100%;
+        border-width: 2px;
+    }
+
+    /* space */
+    .space-p {
+        width: 100%;
+        font-size: clamp(12px, 2vw, 18px);
+    }
+}

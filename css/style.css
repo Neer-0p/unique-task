@@ -1,11 +1,5 @@
 .hero {
-    /* height: 500px; */
-    background-image: url(https://images.pexels.com/photos/276528/pexels-photo-276528.jpeg?_gl=1*tn9otp*_ga*MTY1MTc3Mjk5OS4xNzUwMDU5NzEz*_ga_8JE65Q40S6*czE3NjU0MjY2MTUkbzkkZzEkdDE3NjU0MjY2OTMkajU1JGwwJGgw);
-    background-size: 100%, 100%;
-}
-
-.hero {
-    background: url('/images/Rectangle 1.png') center/cover no-repeat;
+    background-image: url(/images/Rectangle\ 1.png);
     height: 600px;
     display: flex;
     align-items: center;
@@ -89,23 +83,26 @@ a {
 }
 
 /* brand */
-.brand{
+.brand {
     /* border: 4px solid; */
     text-align: center;
     background-color: rgb(233, 230, 227);
     padding: 10px;
 }
-.data{
+
+.data {
     /* border: 2px solid; */
     padding-top: 5px;
     margin-top: 5px;
 }
-.brand-h1{
+
+.brand-h1 {
     color: #0C141DE5;
     font-size: clamp(32px, 5vw, 56px);
     font-family: "Forum", serif;
 }
-.brand-p{
+
+.brand-p {
     color: #0F1924B8;
     font-size: clamp(12px, 2vw, 18px);
     width: 60%;
@@ -113,11 +110,13 @@ a {
     margin: 0 auto;
     font-weight: 400;
 }
-.line-brand{
+
+.line-brand {
     border-top: 1px solid;
     margin-top: 20px;
 }
-.btn-brand{
+
+.btn-brand {
     height: 40px;
     background-color: #152231;
     color: white;
@@ -130,8 +129,113 @@ a {
     font-style: bold;
     font-size: 14px;
 }
-.a-brand{
+
+.a-brand {
     text-decoration: underline;
+    font-weight: 700;
+    font-style: bold;
+}
+
+/* product */
+.title-pro {
+    width: 75%;
+    font-size: clamp(32px, 5vw, 56px);
+    font-family: "Forum", serif;
+    font-weight: 400;
+}
+
+.img-box {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-title {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    margin: 0;
+    padding: 8px 0px;
+    padding-left: 10px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* reason */
+.reason {
+    background-color: #0F1924;
+    padding: 60px 20px;
+}
+
+.reason-h3 {
+    font-family: "Forum", serif;
+    font-weight: 400;
+    color: white;
+    font-size: clamp(32px, 5vw, 56px);
+}
+
+.reason-p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.reason h1 {
+    font-size: 36px;
+    margin-bottom: 0;
+}
+
+/* news */
+.news-h1 {
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-size: clamp(32px, 5vw, 56px);
+}
+.news-p{
+    font-size: clamp(12px, 2vw, 18px);
+    color: grey;
+}
+
+/* contact */
+.contact{
+    background-image: url(/images/Rectangle\ 31.png);
+}
+.contact-h1{
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-size: clamp(32px, 5vw, 56px);
+}
+.contact-p{
+    width: 70%;
+    font-size: clamp(12px, 2vw, 18px);
+}
+.btn-contact{
+    color: white;
+    border: 1px solid white;
+}
+
+/* ever space */
+.space-h1{
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-size: clamp(20px, 5vw, 36px);
+}
+.space-p{
+    width: 40%;
+    font-size: clamp(12px, 2vw, 18px);
+}
+.space-h3{
+    margin-top: 10px;
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-size: clamp(20px, 5vw, 32px);
+}
+.space-p1{
+    font-size: clamp(12px, 2vw, 16px);
+    color: grey;
+}
+.space-btn{
     font-weight: 700;
     font-style: bold;
 }
