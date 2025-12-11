@@ -1,0 +1,17 @@
+@media (max-width: 991px) {
+            .center-logo {
+                position: static;
+                transform: none;
+                margin: 10px auto;
+            }
+
+            .navbar-transparent {
+                background: rgba(0, 0, 0, 0.4);
+                backdrop-filter: blur(4px);
+            }
+
+            .title {
+                width: 100%;
+                border-width: 2px;
+            }
+        }
